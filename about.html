@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Visionaries — ATHENA Team</title>
+    
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+    <!-- App CSS -->
+    <link rel="stylesheet" href="css/styles.css" />
+
+    <style>
+        /* Force Stark Black & White */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #000000 !important;
+            color: #ffffff !important;
+            margin: 0;
+            padding: 0;
+        }
+
+        .about-hero {
+            padding: 10rem 10% 5rem;
+            text-align: center;
+        }
+
+        .section-label {
+            font-size: 0.8rem;
+            font-weight: 800;
+            letter-spacing: 0.3em;
+            text-transform: uppercase;
+            color: #777;
+            margin-bottom: 1rem;
+        }
+
+        .section-title {
+            font-size: clamp(2.5rem, 6vw, 4rem);
+            font-weight: 900;
+            line-height: 1.1;
+            margin: 0;
+            color: #fff;
+        }
+
+        .section-subtitle {
+            font-size: 1.1rem;
+            color: #aaa;
+            max-width: 600px;
+            margin: 2rem auto 0;
+            line-height: 1.6;
+        }
+
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            margin-top: 5rem;
+            max-width: 1200px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .member-card {
+            background: #000;
+            border: 1px solid #333;
+            padding: 4rem 2rem;
+            text-align: center;
+            transition: border-color 0.3s ease;
+        }
+
+        .member-card:hover {
+            border-color: #fff;
+        }
+
+        .member-icon {
+            font-size: 2.5rem;
+            margin-bottom: 2rem;
+            color: #fff;
+        }
+
+        .member-card h3 {
+            font-size: 1.8rem;
+            font-weight: 800;
+            margin: 0 0 10px 0;
+            color: #fff;
+            text-transform: uppercase;
+            letter-spacing: -0.02em;
+        }
+
+        .member-card p {
+            font-size: 0.8rem;
+            font-weight: 700;
+            color: #666;
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            margin: 0;
+        }
+
+        /* Nav Fix */
+        #navbar {
+            background: #000 !important;
+            border-bottom: 1px solid #222;
+        }
+        .nav-links a { font-weight: 600; font-size: 0.85rem; }
+    </style>
+</head>
+<body>
+
+<nav id="navbar">
+    <div class="logo"><a href="index.html">ATHENA</a></div>
+    <div class="nav-links">
+        <a href="index.html#features">Features</a>
+        <a href="index.html#architecture">Architecture</a>
+        <a href="about.html" style="color: #fff;">About Team</a>
+        <a href="index.html#download">Download</a>
+        <button id="theme-toggle">
+            <i class="fas fa-moon"></i>
+        </button>
+    </div>
+</nav>
+
+<section class="about-hero">
+    <div class="section-label">The Visionaries</div>
+    <h1 class="section-title">The Minds Behind ATHENA</h1>
+    <p class="section-subtitle">
+        A multi-disciplinary team of students dedicated to building the future of privacy-first offline AI.
+    </p>
+
+    <div class="team-grid">
+        <!-- TEJAS -->
+        <div class="member-card">
+            <div class="member-icon"><i class="fas fa-brain"></i></div>
+            <h3>TEJAS</h3>
+            <p>AI STUDENT</p>
+        </div>
+
+        <!-- KIRAN -->
+        <div class="member-card">
+            <div class="member-icon"><i class="fas fa-cloud"></i></div>
+            <h3>KIRAN</h3>
+            <p>CLOUD STUDENT</p>
+        </div>
+
+        <!-- JATHIN -->
+        <div class="member-card">
+            <div class="member-icon"><i class="fas fa-microchip"></i></div>
+            <h3>JATHIN</h3>
+            <p>AI STUDENT</p>
+        </div>
+
+        <!-- VISHAL -->
+        <div class="member-card">
+            <div class="member-icon"><i class="fas fa-user-shield"></i></div>
+            <h3>VISHAL</h3>
+            <p>CYBER STUDENT</p>
+        </div>
+    </div>
+</section>
+
+<footer style="padding: 4rem 10%; margin-top: 5rem; border-top: 1px solid #222; text-align: center;">
+    <div class="footer-logo">ATHENA</div>
+    <p style="color: #666; font-size: 0.8rem; margin-top: 10px;">&copy; 2026 ATHENA Project Team. All rights reserved.</p>
+</footer>
+
+</body>
+</html>

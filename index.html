@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ATHENA — Offline Voice Assistant for Windows</title>
+    <meta name="description" content="ATHENA is a 100% offline, privacy-first voice assistant for Windows with AES-256 encryption, 86+ commands, and zero cloud dependency." />
+    <meta name="keywords" content="offline voice assistant, privacy, Windows, VOSK, speech recognition, ATHENA" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+    <!-- App CSS -->
+    <link rel="stylesheet" href="css/styles.css" />
+
+    <!-- Razorpay -->
+    <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+
+    <!-- Google Identity Services (Direct OAuth) -->
+    <script src="https://accounts.google.com/gsi/client" async defer></script>
+</head>
+<body class="dark-mode">
+
+<!-- ======================================================
+     NAVIGATION
+     ====================================================== -->
+<nav id="navbar">
+    <div class="logo">ATHENA</div>
+    <div class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#architecture">Architecture</a>
+        <a href="about.html">About Team</a>
+        <a href="#download">Download</a>
+        <button id="theme-toggle" aria-label="Toggle theme">
+            <i class="fas fa-moon"></i>
+        </button>
+        <button id="auth-btn" class="btn btn-primary">
+            <i class="fab fa-google"></i> Sign In
+        </button>
+    </div>
+</nav>
+
+<!-- ======================================================
+     HERO SECTION
+     ====================================================== -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <div class="hero-badge">
+            <i class="fas fa-shield-halved"></i>
+            100% Offline &bull; Zero Cloud Dependency
+        </div>
+        <h1>
+            Meet <span class="gradient-text">ATHENA</span> —<br />
+            Your Private Voice AI
+        </h1>
+        <p>
+            A production-grade, 100% offline voice assistant for Windows.
+            AES-256 encryption, VOSK speech recognition, 86+ voice commands —
+            all running entirely on <em>your machine</em>.
+        </p>
+        <div class="hero-cta">
+            <a href="#download" class="btn btn-primary" id="hero-download-cta">
+                <i class="fas fa-download"></i> Download ATHENA
+            </a>
+            <a href="#features" class="btn btn-outline">
+                <i class="fas fa-play-circle"></i> Explore Features
+            </a>
+        </div>
+    </div>
+
+    <div class="hero-stats">
+        <div class="stat">
+            <div class="stat-number">86+</div>
+            <div class="stat-label">Voice Commands</div>
+        </div>
+        <div class="stat">
+            <div class="stat-number">6</div>
+            <div class="stat-label">Core Modules</div>
+        </div>
+        <div class="stat">
+            <div class="stat-number">100%</div>
+            <div class="stat-label">Offline</div>
+        </div>
+        <div class="stat">
+            <div class="stat-number">AES‑256</div>
+            <div class="stat-label">Encrypted</div>
+        </div>
+    </div>
+</section>
+
+<!-- ======================================================
+     FEATURES SECTION
+     ====================================================== -->
+<section id="features" class="features">
+    <div class="section-header">
+        <div class="section-label">Capabilities</div>
+        <h2 class="section-title">Everything you need,<br /><span class="gradient-text">none of the tracking.</span></h2>
+        <p class="section-subtitle">Six powerful modules — all running locally, with no microphone data ever leaving your device.</p>
+    </div>
+
+    <div class="features-grid">
+        <div class="feature-card glass">
+            <div class="feature-icon"><i class="fas fa-desktop"></i></div>
+            <h3>System Control</h3>
+            <p>Open apps, control volume, manage windows, lock/restart your PC — all by voice. Full Windows integration via Win32 API.</p>
+        </div>
+
+        <div class="feature-card glass">
+            <div class="feature-icon"><i class="fas fa-note-sticky"></i></div>
+            <h3>Notes &amp; Tasks</h3>
+            <p>Dictate encrypted notes and task lists. All data is stored locally with AES-256 encryption — invisible to everyone but you.</p>
+        </div>
+
+        <div class="feature-card glass">
+            <div class="feature-icon"><i class="fas fa-music"></i></div>
+            <h3>Music Player</h3>
+            <p>Play, pause, skip, and control your local music library by voice. Zero streaming services required.</p>
+        </div>
+
+        <div class="feature-card glass">
+            <div class="feature-icon"><i class="fas fa-globe"></i></div>
+            <h3>Browser Automation</h3>
+            <p>Open websites, search the web, browse on command. ATHENA controls your browser without any extension installs.</p>
+        </div>
+
+        <div class="feature-card glass">
+            <div class="feature-icon"><i class="fas fa-brain"></i></div>
+            <h3>NLP Processing</h3>
+            <p>Advanced fuzzy-matching NLP engine understands natural phrasing. No rigid keywords required — speak naturally.</p>
+        </div>
+
+        <div class="feature-card glass">
+            <div class="feature-icon"><i class="fas fa-clock"></i></div>
+            <h3>Time Utilities</h3>
+            <p>Set alarms, timers, and stopwatches by voice. Integrated calendar reminders and event scheduling.</p>
+        </div>
+    </div>
+</section>
+
+<!-- ======================================================
+     ARCHITECTURE SECTION
+     ====================================================== -->
+<section id="architecture" class="architecture">
+    <div class="section-header">
+        <div class="section-label">Under the Hood</div>
+        <h2 class="section-title">Built on a <span class="gradient-text">solid stack.</span></h2>
+        <p class="section-subtitle">Every layer is chosen for performance, privacy, and portability on Windows 10/11.</p>
+    </div>
+
+    <div class="arch-grid">
+        <div class="arch-item glass">
+            <div class="arch-icon"><i class="fas fa-microphone-lines"></i></div>
+            <h4>VOSK STT</h4>
+            <p>Offline speech-to-text engine. Processes audio locally with no API calls.</p>
+        </div>
+
+        <div class="arch-item glass">
+            <div class="arch-icon"><i class="fas fa-volume-high"></i></div>
+            <h4>Windows SAPI5</h4>
+            <p>Native Windows speech synthesis. Fast, natural-sounding TTS without latency.</p>
+        </div>
+
+        <div class="arch-item glass">
+            <div class="arch-icon"><i class="fas fa-layer-group"></i></div>
+            <h4>Modular Core</h4>
+            <p>Plugin-style module architecture. Each feature is isolated, testable, and hot-swappable.</p>
+        </div>
+
+        <div class="arch-item glass">
+            <div class="arch-icon"><i class="fas fa-bolt"></i></div>
+            <h4>Multi-threading</h4>
+            <p>Parallel command processing ensures ATHENA never blocks or stutters mid-session.</p>
+        </div>
+
+        <div class="arch-item glass">
+            <div class="arch-icon"><i class="fas fa-lock"></i></div>
+            <h4>AES-256 Storage</h4>
+            <p>All notes and tasks are encrypted at rest using PyCryptodome's AES-256-CBC.</p>
+        </div>
+
+        <div class="arch-item glass">
+            <div class="arch-icon"><i class="fab fa-python"></i></div>
+            <h4>Python 3.10+</h4>
+            <p>Written in pure Python. Bundled as a standalone .exe for zero-dependency installation.</p>
+        </div>
+    </div>
+</section>
+
+<!-- ======================================================
+     SECURITY SECTION
+     ====================================================== -->
+<section id="security" class="security">
+    <div class="section-header" style="margin-bottom: 3rem;">
+        <div class="section-label">Privacy &amp; Security</div>
+        <h2 class="section-title">Your data stays <span class="gradient-text">yours.</span></h2>
+    </div>
+
+    <div class="security-inner">
+        <div>
+            <p style="color: var(--text-muted); margin-bottom: 2rem; font-size: 0.95rem; line-height: 1.8;">
+                ATHENA was designed from the ground up as a privacy-first system.
+                No analytics, no telemetry, no cloud calls — your voice data never
+                leaves your machine.
+            </p>
+            <ul class="security-list">
+                <li><i class="fas fa-check-circle"></i><span>All voice processing happens on-device with VOSK (no API key needed)</span></li>
+                <li><i class="fas fa-check-circle"></i><span>Notes and tasks encrypted with AES-256 before writing to disk</span></li>
+                <li><i class="fas fa-check-circle"></i><span>No background telemetry, no crash reporting, no usage analytics</span></li>
+                <li><i class="fas fa-check-circle"></i><span>Fully sandboxed — requests no network permissions at runtime</span></li>
+                <li><i class="fas fa-check-circle"></i><span>Open module architecture you can audit and extend yourself</span></li>
+            </ul>
+        </div>
+
+        <div class="security-badges">
+            <div class="sec-badge glass">
+                <div class="sec-badge-icon"><i class="fas fa-wifi-slash"></i></div>
+                <div class="sec-badge-text">
+                    <h4>Fully Offline Runtime</h4>
+                    <p>Zero network calls after installation. Works in airplane mode, air-gapped environments, and corporate networks.</p>
+                </div>
+            </div>
+            <div class="sec-badge glass">
+                <div class="sec-badge-icon"><i class="fas fa-key"></i></div>
+                <div class="sec-badge-text">
+                    <h4>AES-256 Encryption</h4>
+                    <p>Military-grade encryption for all stored data. Your encryption key never leaves your device.</p>
+                </div>
+            </div>
+            <div class="sec-badge glass">
+                <div class="sec-badge-icon"><i class="fab fa-windows"></i></div>
+                <div class="sec-badge-text">
+                    <h4>Windows Native</h4>
+                    <p>Leverages SAPI5 and Win32 APIs directly — no third-party cloud bridges or middleware.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ======================================================
+     DOWNLOAD / PAYMENT SECTION
+     ====================================================== -->
+<section id="download" class="download-section">
+    <div class="section-header">
+        <div class="section-label">Get Started</div>
+        <h2 class="section-title">Download <span class="gradient-text">ATHENA</span></h2>
+        <p class="section-subtitle">One-time unlock. No subscription. No recurring fees.</p>
+    </div>
+
+    <div class="payment-card glass">
+
+        <!-- STEP 1: Not signed in -->
+        <div id="pre-auth-msg">
+            <i class="fab fa-google" style="font-size: 2rem; color: var(--primary); margin-bottom: 1rem; display: block;"></i>
+            <p style="font-size: 0.95rem; color: var(--text-muted); margin-bottom: 1.5rem;">
+                Sign in with your Google account to continue to payment.
+            </p>
+            <!-- Container for Google's official rendered button -->
+            <div id="google-btn-container" style="width: 100%; display: flex; justify-content: center;"></div>
+        </div>
+
+        <!-- STEP 2: Signed in, not paid -->
+        <div id="auth-success-msg" style="display: none;">
+            <div style="margin-bottom: 1.5rem;">
+                <div style="font-size: 0.85rem; color: var(--text-muted);">Signed in as</div>
+                <div style="font-weight: 700; margin-top: 0.25rem;" id="user-name">—</div>
+            </div>
+
+            <!-- Steps indicator -->
+            <div class="download-flow">
+                <div class="step-indicator completed">
+                    <i class="fas fa-check-circle"></i> Step 1 — Google Sign-In complete
+                </div>
+                <div class="step-indicator active">
+                    <i class="fas fa-credit-card"></i> Step 2 — Complete ₹1 payment
+                </div>
+                <div class="step-indicator">
+                    <i class="fas fa-download"></i> Step 3 — Download ATHENA.exe
+                </div>
+            </div>
+
+            <div class="price-tag">₹1.00</div>
+            <p class="price-note">One-time access fee &bull; No subscription</p>
+
+            <button id="pay-btn" class="btn btn-primary">
+                <i class="fas fa-credit-card"></i> Pay ₹1 &amp; Unlock Download
+            </button>
+        </div>
+
+        <!-- STEP 3: Payment done -->
+        <div id="download-container" style="display: none;">
+            <div class="download-flow" style="margin-bottom: 2rem;">
+                <div class="step-indicator completed">
+                    <i class="fas fa-check-circle"></i> Step 1 — Google Sign-In complete
+                </div>
+                <div class="step-indicator completed">
+                    <i class="fas fa-check-circle"></i> Step 2 — Payment verified
+                </div>
+                <div class="step-indicator active">
+                    <i class="fas fa-download"></i> Step 3 — Download ready!
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-bottom: 1.5rem;">
+                <div style="font-size: 3rem; color: #22c55e; margin-bottom: 0.5rem;">
+                    <i class="fas fa-check-circle"></i>
+                </div>
+                <div style="font-weight: 700; font-size: 1.05rem;">Payment Confirmed</div>
+                <div style="font-size: 0.83rem; color: var(--text-muted); margin-top: 0.25rem;">
+                    Payment ID: <span id="payment-id-display" style="font-family: monospace;">—</span>
+                </div>
+            </div>
+
+            <a id="final-download-link" href="#" class="btn btn-primary download-btn-full">
+                <i class="fas fa-download"></i> Download ATHENA.exe
+            </a>
+        </div>
+
+    </div><!-- /.payment-card -->
+
+    <!-- OS badge -->
+    <p style="text-align: center; margin-top: 1.5rem; font-size: 0.8rem; color: var(--text-muted);">
+        <i class="fab fa-windows"></i> Windows 10 / 11 &bull; Python-bundled standalone .exe &bull; ~85 MB
+    </p>
+</section>
+
+<!-- ======================================================
+     FOOTER
+     ====================================================== -->
+<footer>
+    <div>
+        <div class="footer-logo">ATHENA</div>
+        <p style="margin-top: 0.4rem;">Privacy-first voice assistant, built for Windows.</p>
+    </div>
+    <nav class="footer-links">
+        <a href="#features">Features</a>
+        <a href="#architecture">Architecture</a>
+        <a href="#security">Privacy</a>
+        <a href="#download">Download</a>
+    </nav>
+    <p>&copy; 2026 ATHENA Project. All rights reserved.</p>
+</footer>
+
+<!-- ======================================================
+     SCRIPTS
+     ====================================================== -->
+<script src="js/app.js"></script>
+<div id="g_id_onload"
+     data-client_id="238487632360-6jdnuar7vom0o5rc09la895la8r9tm2o.apps.googleusercontent.com"
+     data-callback="handleCredentialResponse">
+</div>
+
+</body>
+</html>

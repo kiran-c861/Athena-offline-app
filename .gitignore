@@ -1,0 +1,11 @@
+# Ignore large release files
+release/ATHENA.exe
+
+# Ignore Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ignore AWS/Environment secrets if any
+.env
+.aws/
