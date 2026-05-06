@@ -4,8 +4,8 @@
 // =============================================================================
 
 // --- Configuration ---
-const GOOGLE_CLIENT_ID = "238487632360-6jdnuar7vom0o5rc09la895la8r9tm2o.apps.googleusercontent.com";
-const RAZORPAY_KEY = "rzp_test_SMfrxJ6Y6HiEQK";
+const GOOGLE_CLIENT_ID = "your-clint-id";
+const RAZORPAY_KEY = "razorpay-key";
 const ATHENA_DOWNLOAD_URL = "https://YOUR-BUCKET.s3.amazonaws.com/release/ATHENA.exe";
 
 // --- App State ---
